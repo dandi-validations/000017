@@ -1,0 +1,316 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-11 01:36:15,445 [    INFO] Validating 39 files
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:36:28,942 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:36:29,724 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:36:30,378 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:36:30,616 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:36:31,110 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:36:31,708 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:36:31,869 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-11 01:36:31,936 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:36:35,137 [    INFO] [1/39] sub-Radnitz/sub-Radnitz_ses-20170109T120000.nwb: 21 issues
+2026-12-11 01:36:35,286 [    INFO] [2/39] sub-Radnitz/sub-Radnitz_ses-20170112T120000.nwb: 21 issues
+2026-12-11 01:36:36,636 [    INFO] [3/39] sub-Radnitz/sub-Radnitz_ses-20170110T120000.nwb: 20 issues
+2026-12-11 01:36:36,962 [    INFO] [4/39] sub-Radnitz/sub-Radnitz_ses-20170108T120000.nwb: 21 issues
+2026-12-11 01:36:38,327 [    INFO] [5/39] sub-Tatum/sub-Tatum_ses-20171206T120000.nwb: 19 issues
+2026-12-11 01:36:38,487 [    INFO] [6/39] sub-Tatum/sub-Tatum_ses-20171207T120000.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:36:39,456 [    INFO] [7/39] sub-Tatum/sub-Tatum_ses-20171208T120000.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:36:46,758 [    INFO] [8/39] sub-Cori/sub-Cori_ses-20161217T120000.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:36:47,145 [    INFO] [9/39] sub-Cori/sub-Cori_ses-20161214T120000.nwb: 20 issues
+2026-12-11 01:36:47,497 [    INFO] [10/39] sub-Cori/sub-Cori_ses-20161218T120000.nwb: 20 issues
+2026-12-11 01:36:51,560 [    INFO] [11/39] sub-Tatum/sub-Tatum_ses-20171209T120000.nwb: 20 issues
+2026-12-11 01:42:34,720 [    INFO] [12/39] sub-Radnitz/sub-Radnitz_ses-20170111T120000.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'eye_area': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'eye_xy_positions': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:42:44,809 [    INFO] [13/39] sub-Muller/sub-Muller_ses-20170109T120000.nwb: 21 issues
+2026-12-11 01:42:45,470 [    INFO] [14/39] sub-Muller/sub-Muller_ses-20170108T120000.nwb: 22 issues
+2026-12-11 01:42:45,796 [    INFO] [15/39] sub-Moniz/sub-Moniz_ses-20170518T120000.nwb: 20 issues
+2026-12-11 01:42:46,099 [    INFO] [16/39] sub-Forssmann/sub-Forssmann_ses-20171105T120000.nwb: 20 issues
+2026-12-11 01:42:46,815 [    INFO] [17/39] sub-Theiler/sub-Theiler_ses-20171011T120000.nwb: 20 issues
+2026-12-11 01:42:47,189 [    INFO] [18/39] sub-Moniz/sub-Moniz_ses-20170515T120000.nwb: 21 issues
+2026-12-11 01:42:47,377 [    INFO] [19/39] sub-Moniz/sub-Moniz_ses-20170516T120000.nwb: 20 issues
+2026-12-11 01:42:47,456 [    INFO] [20/39] sub-Muller/sub-Muller_ses-20170107T120000.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'eye_area': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: TimeSeries 'eye_xy_positions': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:42:55,129 [    INFO] [21/39] sub-Forssmann/sub-Forssmann_ses-20171104T120000.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:42:56,452 [    INFO] [22/39] sub-Forssmann/sub-Forssmann_ses-20171102T120000.nwb: 20 issues
+2026-12-11 01:42:57,049 [    INFO] [23/39] sub-Lederberg/sub-Lederberg_ses-20171210T120000.nwb: 21 issues
+2026-12-11 01:42:57,938 [    INFO] [24/39] sub-Forssmann/sub-Forssmann_ses-20171101T120000.nwb: 20 issues
+2026-12-11 01:42:58,946 [    INFO] [25/39] sub-Hench/sub-Hench_ses-20170618T120000.nwb: 19 issues
+2026-12-11 01:42:59,299 [    INFO] [26/39] sub-Hench/sub-Hench_ses-20170616T120000.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:43:00,180 [    INFO] [27/39] sub-Hench/sub-Hench_ses-20170617T120000.nwb: 21 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:43:00,824 [    INFO] [28/39] sub-Hench/sub-Hench_ses-20170615T120000.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:43:05,075 [    INFO] [29/39] sub-Lederberg/sub-Lederberg_ses-20171209T120000.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:43:08,576 [    INFO] [30/39] sub-Lederberg/sub-Lederberg_ses-20171207T120000.nwb: 20 issues
+2026-12-11 01:43:09,185 [    INFO] [31/39] sub-Lederberg/sub-Lederberg_ses-20171205T120000.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:43:10,050 [    INFO] [32/39] sub-Richards/sub-Richards_ses-20171031T120000.nwb: 19 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+2026-12-11 01:43:11,503 [    INFO] [33/39] sub-Lederberg/sub-Lederberg_ses-20171208T120000.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:43:15,781 [    INFO] [34/39] sub-Richards/sub-Richards_ses-20171102T120000.nwb: 21 issues
+2026-12-11 01:43:16,389 [    INFO] [35/39] sub-Richards/sub-Richards_ses-20171029T120000.nwb: 19 issues
+2026-12-11 01:43:17,580 [    INFO] [36/39] sub-Lederberg/sub-Lederberg_ses-20171206T120000.nwb: 19 issues
+2026-12-11 01:43:18,209 [    INFO] [37/39] sub-Richards/sub-Richards_ses-20171030T120000.nwb: 20 issues
+2026-12-11 01:51:18,256 [    INFO] [38/39] sub-Lederberg/sub-Lederberg_ses-20171211T120000.nwb: 20 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:58: UserWarning: Loaded namespace 'AIBS_ecephys' is missing the required key 'version'. Version will be set to 'None'. Please notify the extension author.
+  warn(f"Loaded namespace '{name}' is missing the required key 'version'. Version will be set to "
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: IntervalSeries 'wheel_moves': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-11 01:51:27,555 [    INFO] [39/39] sub-Richards/sub-Richards_ses-20171101T120000.nwb: 20 issues
+2026-12-11 01:51:28,808 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 824
+By severity:
+  ERROR: 539
+  WARNING: 246
+  INFO: 39
+By validator:
+  nwbinspector: 395
+  pynwb: 390
+  dandi: 39
+By standard:
+  N/A: 395
+  NWB: 390
+  DANDI-LAYOUT: 39
+2026-12-11 01:51:28,809 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.11-01.36.12Z-4668.log
+2026-12-11 01:51:29,637 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.11-01.51.29Z-15967.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
