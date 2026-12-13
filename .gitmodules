@@ -3,13 +3,13 @@
 	url = https://github.com/dandi-validations/000017
 	branch = d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0
 	datalad-id = 10082892-3c96-43d2-9032-d602140190e0
-[submodule "derivatives/latest/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0"]
-	path = derivatives/latest/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0
-	url = https://github.com/dandi-validations/000017
-	branch = d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0
-	datalad-id = 10082892-3c96-43d2-9032-d602140190e0
 [submodule "pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0"]
 	path = derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0
+	url = https://github.com/dandi-validations/000017
+	branch = d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0
+	datalad-id = 808db6b9-fd5e-4531-b33c-27f8ea55fb2f
+[submodule "derivatives/latest/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0"]
+	path = derivatives/latest/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0
 	url = https://github.com/dandi-validations/000017
 	branch = d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0
 	datalad-id = 808db6b9-fd5e-4531-b33c-27f8ea55fb2f
